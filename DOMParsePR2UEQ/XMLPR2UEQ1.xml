@@ -1,0 +1,476 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<Autoszerviz xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="XMLPR2UEQ.xsd">
+      
+    <Ugyfelek>
+            
+        <Ugyfel>
+                  
+            <Ukod>U001</Ukod>
+                  
+            <Nev>
+                        
+                <Keresztnev>Dominik</Keresztnev>
+                        
+                <Vezeteknev>Dudas</Vezeteknev>
+                      
+            </Nev>
+                  
+            <Cim>
+                        
+                <Varos>Miskolc</Varos>
+                        
+                <Utca>Petofi utca</Utca>
+                        
+                <Hazszam>12</Hazszam>
+                      
+            </Cim>
+                  
+            <Email>dominik@example.com</Email>
+                  
+            <Telefonok>
+                        
+                <Telefon>+36301234567</Telefon>
+                        
+                <Telefon>+36201234567</Telefon>
+                        
+                <Telefon>+36701234567</Telefon>
+                      
+            </Telefonok>
+                
+        </Ugyfel>
+            
+        <Ugyfel>
+                  
+            <Ukod>U002</Ukod>
+                  
+            <Nev>
+                        
+                <Keresztnev>Peter</Keresztnev>
+                        
+                <Vezeteknev>Kovacs</Vezeteknev>
+                      
+            </Nev>
+                  
+            <Cim>
+                        
+                <Varos>Kazincbarcika</Varos>
+                        
+                <Utca>Kossuth utca</Utca>
+                        
+                <Hazszam>5</Hazszam>
+                      
+            </Cim>
+                  
+            <Email>peter.kovacs@example.com</Email>
+                  
+            <Telefonok>
+                        
+                <Telefon>+36305551111</Telefon>
+                        
+                <Telefon>+36305552222</Telefon>
+                        
+                <Telefon>+36305553333</Telefon>
+                      
+            </Telefonok>
+                
+        </Ugyfel>
+            
+        <Ugyfel>
+                  
+            <Ukod>U003</Ukod>
+                  
+            <Nev>
+                        
+                <Keresztnev>Anna</Keresztnev>
+                        
+                <Vezeteknev>Nagy</Vezeteknev>
+                      
+            </Nev>
+                  
+            <Cim>
+                        
+                <Varos>Nyiregyhaza</Varos>
+                        
+                <Utca>Rakoczi utca</Utca>
+                        
+                <Hazszam>20</Hazszam>
+                      
+            </Cim>
+                  
+            <Email>anna.nagy@example.com</Email>
+                  
+            <Telefonok>
+                        
+                <Telefon>+36306661111</Telefon>
+                        
+                <Telefon>+36306662222</Telefon>
+                        
+                <Telefon>+36306663333</Telefon>
+                      
+            </Telefonok>
+                
+        </Ugyfel>
+          
+    </Ugyfelek>
+      
+    <Autok>
+            
+        <Auto>
+                  
+            <Akod>A001</Akod>
+                  
+            <Ukod>U001</Ukod>
+                  
+            <Rendszam>ABC-123</Rendszam>
+                  
+            <Marka>BMW</Marka>
+                  
+            <Modell>E46 318i</Modell>
+                  
+            <Evjarat>2000</Evjarat>
+                  
+            <KilometerAllas>245000</KilometerAllas>
+                
+        </Auto>
+            
+        <Auto>
+                  
+            <Akod>A002</Akod>
+                  
+            <Ukod>U002</Ukod>
+                  
+            <Rendszam>DEF-456</Rendszam>
+                  
+            <Marka>Ford</Marka>
+                  
+            <Modell>Focus ST</Modell>
+                  
+            <Evjarat>2006</Evjarat>
+                  
+            <KilometerAllas>198000</KilometerAllas>
+                
+        </Auto>
+            
+        <Auto>
+                  
+            <Akod>A003</Akod>
+                  
+            <Ukod>U003</Ukod>
+                  
+            <Rendszam>GHI-789</Rendszam>
+                  
+            <Marka>Opel</Marka>
+                  
+            <Modell>Astra G</Modell>
+                  
+            <Evjarat>2004</Evjarat>
+                  
+            <KilometerAllas>220000</KilometerAllas>
+                
+        </Auto>
+          
+    </Autok>
+      
+    <Munkalapok>
+            
+        <Munkalap>
+                  
+            <Mkod>M001</Mkod>
+                  
+            <Akod>A001</Akod>
+                  
+            <Hibaleiras>Olajcsere es altalanos atvizsgalas</Hibaleiras>
+                  
+            <JavitasiIdoszak>
+                        
+                <Kezdet>2026-05-10</Kezdet>
+                        
+                <Vege>2026-05-10</Vege>
+                      
+            </JavitasiIdoszak>
+                  
+            <FelvetelDatuma>2026-05-09</FelvetelDatuma>
+                  
+            <Statusz>Lezarva</Statusz>
+                
+        </Munkalap>
+            
+        <Munkalap>
+                  
+            <Mkod>M002</Mkod>
+                  
+            <Akod>A002</Akod>
+                  
+            <Hibaleiras>Fekrendszer ellenorzese es betetcsere</Hibaleiras>
+                  
+            <JavitasiIdoszak>
+                        
+                <Kezdet>2026-05-11</Kezdet>
+                        
+                <Vege>2026-05-12</Vege>
+                      
+            </JavitasiIdoszak>
+                  
+            <FelvetelDatuma>2026-05-10</FelvetelDatuma>
+                  
+            <Statusz>Folyamatban</Statusz>
+                
+        </Munkalap>
+            
+        <Munkalap>
+                  
+            <Mkod>M003</Mkod>
+                  
+            <Akod>A003</Akod>
+                  
+            <Hibaleiras>Futomu beallitas es lengescsillapito ellenorzes</Hibaleiras>
+                  
+            <JavitasiIdoszak>
+                        
+                <Kezdet>2026-05-13</Kezdet>
+                        
+                <Vege>2026-05-13</Vege>
+                      
+            </JavitasiIdoszak>
+                  
+            <FelvetelDatuma>2026-05-12</FelvetelDatuma>
+                  
+            <Statusz>Felvett</Statusz>
+                
+        </Munkalap>
+          
+    </Munkalapok>
+      
+    <Szerelok>
+            
+        <Szerelo>
+                  
+            <Szkod>S001</Szkod>
+                  
+            <Nev>Toth Balazs</Nev>
+                  
+            <Telefonszam>+36301112222</Telefonszam>
+                  
+            <Oradij>8500</Oradij>
+                  
+            <Szakkepesitesek>
+                        
+                <Szakkepesites>Motorszerelo</Szakkepesites>
+                        
+                <Szakkepesites>Diagnosztika</Szakkepesites>
+                        
+                <Szakkepesites>Futomu</Szakkepesites>
+                      
+            </Szakkepesitesek>
+                
+        </Szerelo>
+            
+        <Szerelo>
+                  
+            <Szkod>S002</Szkod>
+                  
+            <Nev>Szabo Mark</Nev>
+                  
+            <Telefonszam>+36302223333</Telefonszam>
+                  
+            <Oradij>9000</Oradij>
+                  
+            <Szakkepesitesek>
+                        
+                <Szakkepesites>Fekrendszer</Szakkepesites>
+                        
+                <Szakkepesites>Karosszeria</Szakkepesites>
+                        
+                <Szakkepesites>Hegesztes</Szakkepesites>
+                      
+            </Szakkepesitesek>
+                
+        </Szerelo>
+            
+        <Szerelo>
+                  
+            <Szkod>S003</Szkod>
+                  
+            <Nev>Varga Adam</Nev>
+                  
+            <Telefonszam>+36303334444</Telefonszam>
+                  
+            <Oradij>8000</Oradij>
+                  
+            <Szakkepesitesek>
+                        
+                <Szakkepesites>Autoelektronika</Szakkepesites>
+                        
+                <Szakkepesites>Klima</Szakkepesites>
+                        
+                <Szakkepesites>Altalanos szerviz</Szakkepesites>
+                      
+            </Szakkepesitesek>
+                
+        </Szerelo>
+          
+    </Szerelok>
+      
+    <Alkatreszek>
+            
+        <Alkatresz>
+                  
+            <Alkod>AL001</Alkod>
+                  
+            <Cikkszam>OLJ-5W40-001</Cikkszam>
+                  
+            <Megnevezes>Motorolaj 5W-40</Megnevezes>
+                  
+            <Egysegar>4500</Egysegar>
+                  
+            <Gyarto>Castrol</Gyarto>
+                  
+            <Kompatibilitasok>
+                        
+                <Kompatibilitas>BMW E46</Kompatibilitas>
+                        
+                <Kompatibilitas>Ford Focus ST</Kompatibilitas>
+                        
+                <Kompatibilitas>Opel Astra G</Kompatibilitas>
+                      
+            </Kompatibilitasok>
+                
+        </Alkatresz>
+            
+        <Alkatresz>
+                  
+            <Alkod>AL002</Alkod>
+                  
+            <Cikkszam>FEK-BET-002</Cikkszam>
+                  
+            <Megnevezes>Elso fekbetet keszlet</Megnevezes>
+                  
+            <Egysegar>18000</Egysegar>
+                  
+            <Gyarto>Brembo</Gyarto>
+                  
+            <Kompatibilitasok>
+                        
+                <Kompatibilitas>Ford Focus ST</Kompatibilitas>
+                        
+                <Kompatibilitas>Ford Focus Mk2</Kompatibilitas>
+                        
+                <Kompatibilitas>Volvo C30</Kompatibilitas>
+                      
+            </Kompatibilitasok>
+                
+        </Alkatresz>
+            
+        <Alkatresz>
+                  
+            <Alkod>AL003</Alkod>
+                  
+            <Cikkszam>FUT-LEN-003</Cikkszam>
+                  
+            <Megnevezes>Lengescsillapito</Megnevezes>
+                  
+            <Egysegar>26000</Egysegar>
+                  
+            <Gyarto>KYB</Gyarto>
+                  
+            <Kompatibilitasok>
+                        
+                <Kompatibilitas>Opel Astra G</Kompatibilitas>
+                        
+                <Kompatibilitas>Opel Zafira A</Kompatibilitas>
+                        
+                <Kompatibilitas>Opel Vectra B</Kompatibilitas>
+                      
+            </Kompatibilitasok>
+                
+        </Alkatresz>
+          
+    </Alkatreszek>
+      
+    <DolgozikRajtaKapcsolatok>
+            
+        <DolgozikRajta>
+                  
+            <Mkod>M001</Mkod>
+                  
+            <Szkod>S001</Szkod>
+                  
+            <LedolgozottOrak>2</LedolgozottOrak>
+                  
+            <MunkavegzesDatuma>2026-05-10</MunkavegzesDatuma>
+                  
+            <FeladatLeirasa>Olajcsere es szurocsere elvegzese</FeladatLeirasa>
+                
+        </DolgozikRajta>
+            
+        <DolgozikRajta>
+                  
+            <Mkod>M002</Mkod>
+                  
+            <Szkod>S002</Szkod>
+                  
+            <LedolgozottOrak>3</LedolgozottOrak>
+                  
+            <MunkavegzesDatuma>2026-05-11</MunkavegzesDatuma>
+                  
+            <FeladatLeirasa>Fekbetet csere es fektarcsa ellenorzes</FeladatLeirasa>
+                
+        </DolgozikRajta>
+            
+        <DolgozikRajta>
+                  
+            <Mkod>M003</Mkod>
+                  
+            <Szkod>S003</Szkod>
+                  
+            <LedolgozottOrak>4</LedolgozottOrak>
+                  
+            <MunkavegzesDatuma>2026-05-13</MunkavegzesDatuma>
+                  
+            <FeladatLeirasa>Futomu vizsgalat es beallitas</FeladatLeirasa>
+                
+        </DolgozikRajta>
+          
+    </DolgozikRajtaKapcsolatok>
+      
+    <Felhasznalasok>
+            
+        <Felhasznalas>
+                  
+            <Mkod>M001</Mkod>
+                  
+            <Alkod>AL001</Alkod>
+                  
+            <Mennyiseg>1</Mennyiseg>
+                  
+            <AktualisEgysegar>4500</AktualisEgysegar>
+                
+        </Felhasznalas>
+            
+        <Felhasznalas>
+                  
+            <Mkod>M002</Mkod>
+                  
+            <Alkod>AL002</Alkod>
+                  
+            <Mennyiseg>1</Mennyiseg>
+                  
+            <AktualisEgysegar>18000</AktualisEgysegar>
+                
+        </Felhasznalas>
+            
+        <Felhasznalas>
+                  
+            <Mkod>M003</Mkod>
+                  
+            <Alkod>AL003</Alkod>
+                  
+            <Mennyiseg>2</Mennyiseg>
+                  
+            <AktualisEgysegar>26000</AktualisEgysegar>
+                
+        </Felhasznalas>
+          
+    </Felhasznalasok>
+    
+</Autoszerviz>

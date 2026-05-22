@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+  <xs:element name="Autoszerviz">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="Ugyfelek">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Ugyfel" minOccurs="3" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="Ukod" type="xs:string"/>
+                    <xs:element name="Nev">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element name="Keresztnev" type="xs:string"/>
+                          <xs:element name="Vezeteknev" type="xs:string"/>
+                        </xs:sequence>
+                      </xs:complexType>
+                    </xs:element>
+                    <xs:element name="Cim">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element name="Varos" type="xs:string"/>
+                          <xs:element name="Utca" type="xs:string"/>
+                          <xs:element name="Hazszam" type="xs:string"/>
+                        </xs:sequence>
+                      </xs:complexType>
+                    </xs:element>
+                    <xs:element name="Email" type="xs:string"/>
+                    <xs:element name="Telefonok">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element name="Telefon" type="xs:string" minOccurs="3" maxOccurs="unbounded"/>
+                        </xs:sequence>
+                      </xs:complexType>
+                    </xs:element>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+
+        <xs:element name="Autok">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Auto" minOccurs="3" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="Akod" type="xs:string"/>
+                    <xs:element name="Ukod" type="xs:string"/>
+                    <xs:element name="Rendszam" type="xs:string"/>
+                    <xs:element name="Marka" type="xs:string"/>
+                    <xs:element name="Modell" type="xs:string"/>
+                    <xs:element name="Evjarat" type="xs:integer"/>
+                    <xs:element name="KilometerAllas" type="xs:integer"/>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+
+        <xs:element name="Munkalapok">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Munkalap" minOccurs="3" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="Mkod" type="xs:string"/>
+                    <xs:element name="Akod" type="xs:string"/>
+                    <xs:element name="Hibaleiras" type="xs:string"/>
+                    <xs:element name="JavitasiIdoszak">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element name="Kezdet" type="xs:date"/>
+                          <xs:element name="Vege" type="xs:date"/>
+                        </xs:sequence>
+                      </xs:complexType>
+                    </xs:element>
+                    <xs:element name="FelvetelDatuma" type="xs:date"/>
+                    <xs:element name="Statusz" type="xs:string"/>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+
+        <xs:element name="Szerelok">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Szerelo" minOccurs="3" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="Szkod" type="xs:string"/>
+                    <xs:element name="Nev" type="xs:string"/>
+                    <xs:element name="Telefonszam" type="xs:string"/>
+                    <xs:element name="Oradij" type="xs:integer"/>
+                    <xs:element name="Szakkepesitesek">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element name="Szakkepesites" type="xs:string" minOccurs="3" maxOccurs="unbounded"/>
+                        </xs:sequence>
+                      </xs:complexType>
+                    </xs:element>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+
+        <xs:element name="Alkatreszek">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Alkatresz" minOccurs="3" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="Alkod" type="xs:string"/>
+                    <xs:element name="Cikkszam" type="xs:string"/>
+                    <xs:element name="Megnevezes" type="xs:string"/>
+                    <xs:element name="Egysegar" type="xs:integer"/>
+                    <xs:element name="Gyarto" type="xs:string"/>
+                    <xs:element name="Kompatibilitasok">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element name="Kompatibilitas" type="xs:string" minOccurs="3" maxOccurs="unbounded"/>
+                        </xs:sequence>
+                      </xs:complexType>
+                    </xs:element>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+
+        <xs:element name="DolgozikRajtaKapcsolatok">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="DolgozikRajta" minOccurs="3" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="Mkod" type="xs:string"/>
+                    <xs:element name="Szkod" type="xs:string"/>
+                    <xs:element name="LedolgozottOrak" type="xs:integer"/>
+                    <xs:element name="MunkavegzesDatuma" type="xs:date"/>
+                    <xs:element name="FeladatLeirasa" type="xs:string"/>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+
+        <xs:element name="Felhasznalasok">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Felhasznalas" minOccurs="3" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="Mkod" type="xs:string"/>
+                    <xs:element name="Alkod" type="xs:string"/>
+                    <xs:element name="Mennyiseg" type="xs:integer"/>
+                    <xs:element name="AktualisEgysegar" type="xs:integer"/>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
